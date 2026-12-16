@@ -13,7 +13,8 @@ fallback only when the session has upload consent and a key.
 3. Leave upload permission off. For an existing session, check its own permission separately.
 4. Skip **Notes** or choose a text model running on this computer. Check automatic tasks too.
 5. Turn off voice memory if you do not want the app to recognize speakers in later recordings.
-6. Choose a folder outside shared or synchronized locations for live files and exports.
+6. Check **Record / import → Write transcript to a live text file**. New setups save plain text under Documents by default.
+7. Turn this off or choose a private folder if Documents syncs to a cloud service.
 
 The first model download needs an internet connection. Downloading a model does not send your recording.
 

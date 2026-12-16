@@ -36,12 +36,14 @@ VTT-only track without linked audio cannot be played.
 
 **Export** writes the whole selected transcript, independent of the current search, as
 TXT, JSON, SRT, or WebVTT. JSON keeps raw text, corrections, timing, and source fields.
-Text and subtitle exports include a separate file with source information. See [how to share a transcript](https://github.com/throndir2/Scenequill/wiki/Sharing-a-Transcript).
+Full text and subtitle exports include a separate file with source information.
+Right-click a selection to [export only those lines](https://github.com/throndir2/Scenequill/wiki/Sharing-a-Transcript#save-only-the-selected-lines) without the extra file.
 
 ## Live transcript file
 
-On **Record / import**, check **Write the transcript to a live text file** and choose a
-folder. The default is `Documents\AudioTranscriber\Live transcripts`. Each session gets
+On **Record / import**, **Write transcript to a live text file** starts on for new setups.
+SceneQuill keeps your saved choice, including Off. Clear the checkbox to stop automatic writes.
+The default folder is `Documents\AudioTranscriber\Live transcripts`. Each session gets
 its own file, named after the session and its start date and time to the second, for
 example `Session 2026-10-09 14-05-30.txt`. If a file with that name already exists when
 a new session starts, a numeric suffix such as ` (2)` is appended so older transcripts

@@ -12,7 +12,7 @@
 | There are more speaker numbers than people | [Listen before merging](https://github.com/throndir2/Scenequill/wiki/Speakers-and-Voice-Library#listen-to-numbered-speakers). Fix isolated lines separately. |
 | The preview has no audio | Check for a linked recording. A `.vtt` import contains text and times only. |
 | A summary describes the wrong meeting | Transcript tasks use the active recording first. When it ends, select the intended session and choose **Update now**. |
-| My export includes people I filtered out | [Export saves the whole session](https://github.com/throndir2/Scenequill/wiki/Sharing-a-Transcript). Make a separate edited copy before sharing. |
+| My export includes people I filtered out | The Export button saves the whole session. Right-click the [selected lines](https://github.com/throndir2/Scenequill/wiki/Sharing-a-Transcript#save-only-the-selected-lines) instead. |
 | The app still uses an AudioTranscriber folder | This is intentional. Keep the folder so SceneQuill can find your [recordings and settings](https://github.com/throndir2/Scenequill/wiki/Data-and-Recovery). |
 
 ## Reporting a problem (diagnostics ZIP)
