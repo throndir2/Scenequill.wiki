@@ -183,8 +183,14 @@ Reference files are shared across templates unless unticked for a template. The 
 can browse the chosen context folder with read-only list, search, and read tools for
 PDF, DOCX, Markdown, text, JSON, CSV, and similar files.
 
-The tools cannot reach outside the context folder. Always-included files are sent in
-full with every update, about 60,000 characters total, so keep them short.
+Add a PDF as an always-included file or put it in the context folder.
+SceneQuill converts the text to Markdown on your computer. It uses page headings
+and converts round bullets to list items. It skips pages without text but keeps
+the original page numbers. For image-only scans, use text recognition first.
+
+The model receives text, not the PDF or its images. Token use depends on the text and model.
+Always-included files share about 60,000 characters per update. For long documents,
+use the context folder. The model can search by text and read up to 20,000 characters at a time.
 
 ## LLM connections
 
